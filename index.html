@@ -160,6 +160,24 @@ $('sub').addEventListener('click',function(){$('nl').innerHTML='<b style="font-s
 var cur=null,f=$('file');
 document.querySelectorAll('.slot').forEach(function(s){s.addEventListener('click',function(){cur=s;f.click()})});
 f.addEventListener('change',function(){var x=f.files[0];if(!x||!cur)return;var r=new FileReader();r.onload=function(){cur.querySelector('img').src=r.result};r.readAsDataURL(x);f.value=''});
+// ---- 行動イベント(Wingify カスタムイベント) ----
+var sent={};
+function once(k,name,props){if(sent[k])return;sent[k]=1;track(name,props)}
+window.addEventListener('scroll',function(){
+  var h=document.documentElement.scrollHeight-innerHeight; if(h<=0)return;
+  var pc=Math.round(scrollY/h*100);
+  [25,50,75,100].forEach(function(m){ if(pc>=m) once('sd'+m,'scroll_depth',{percent:m}) });
+  var lb=document.getElementById('lookbook'); if(lb&&lb.getBoundingClientRect().top<innerHeight*0.6) once('lbv','view_lookbook');
+  var gr=document.getElementById('products'); if(gr&&gr.getBoundingClientRect().top<innerHeight*0.6) once('plv','view_product_list');
+},{passive:true});
+document.addEventListener('click',function(e){
+  var t=e.target;
+  var cta=t.closest('[data-vwo="hero-cta"]'); if(cta) track('cta_click',{label:'hero_primary'});
+  var lbk=t.closest('.slot'); if(lbk) track('lookbook_click',{look:lbk.dataset.vwo});
+  var fl=t.closest('footer a'); if(fl) track('footer_link_click',{label:fl.textContent});
+  var pi=t.closest('.tile img, .tile h3'); if(pi){var a=t.closest('.tile'); track('product_click',{product:(a.querySelector('h3')||{}).textContent||''})}
+  var nl=t.closest('[data-vwo="newsletter-submit"]'); if(nl) track('newsletter_submit',{valid:/@/.test($('mail').value)});
+});
 chips();grid();
 })();
 </script>
