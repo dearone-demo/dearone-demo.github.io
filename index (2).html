@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- Start Wingify SmartCode -->
+<script src="https://edge.wingify.net/tag/1256742.js"></script>
+<!-- End Wingify SmartCode -->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOKI | デモストア</title>
+<meta name="description" content="アパレルECサイトのデモ。商品・ブランドはすべて架空です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F4F4F2;font-family:'Noto Sans JP',sans-serif;color:#141414}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.65}
+button,input{font-family:inherit}
+button{cursor:pointer}
+.btn:hover{opacity:.85}
+.pic{transition:transform .35s}
+.tile:hover .pic{transform:scale(1.04)}
+:focus-visible{outline:2px solid #141414;outline-offset:2px}
+.sec{padding:72px 48px}
+.in{max-width:1280px;margin:0 auto}
+.slot{width:100%;aspect-ratio:3/4;display:block;padding:0;border:0;background:none;overflow:hidden}.slot img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:640px){.sec{padding:48px 20px}header,.hero-t{padding-left:20px!important;padding-right:20px!important}h1{font-size:38px!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+
+<div style="background:#141414;color:#F4F4F2;font-size:12px;letter-spacing:.12em;text-align:center;padding:10px 16px">WINTER SALE 一部商品 最大30%OFF / 11,000円以上のご購入で送料無料(デモ表示)</div>
+
+<header style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding:20px 48px;border-bottom:1px solid #DADAD5">
+<a href="#top" style="font-family:'Jost',sans-serif;font-weight:600;font-size:30px;letter-spacing:.32em">TOKI</a>
+<nav style="display:flex;flex-wrap:wrap;gap:8px 32px;font-family:'Jost',sans-serif;font-size:14px;font-weight:500;letter-spacing:.14em">
+<a href="#products">NEW</a><a href="#products">TOPS</a><a href="#products">OUTER</a><a href="#products">BOTTOMS</a><a href="#products">BAGS</a><a href="#lookbook">LOOKBOOK</a>
+</nav>
+<button class="btn" type="button" aria-label="カート" style="display:flex;align-items:center;gap:10px;background:#141414;color:#F4F4F2;border:0;padding:12px 22px;font-size:13px;font-weight:500;letter-spacing:.06em;min-height:44px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4F4F2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+<span>カート <span id="cc">0</span>点</span><span id="ct" style="opacity:.75">¥0</span>
+</button>
+</header>
+
+<section id="top" style="background:#E7E7E2">
+<div style="display:flex;flex-wrap:wrap;align-items:stretch;max-width:1360px;margin:0 auto">
+<div class="hero-t" style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:28px;padding:72px 48px">
+<span style="font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.3em;font-weight:500">WINTER COLLECTION</span>
+<h1 style="margin:0;font-weight:500;font-size:54px;line-height:1.35;letter-spacing:.03em">毎日着たくなる、<br>ちょうどいい服。</h1>
+<p style="margin:0;font-size:16px;line-height:2;color:#43433F;max-width:28em">上質な素材と、長く着られるシルエット。この冬の定番を、ひとつずつ選べるコレクションです。</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<a class="btn" id="cta-primary" data-vwo="hero-cta" href="#products" style="background:#141414;color:#F4F4F2;padding:17px 40px;font-size:14px;font-weight:700;letter-spacing:.1em">新着アイテムを見る</a>
+<a class="btn" href="#lookbook" style="border:1.5px solid #141414;padding:15px 40px;font-size:14px;font-weight:700;letter-spacing:.1em">ルックブック</a>
+</div>
+</div>
+<div style="flex:1 1 520px;min-width:0;background:#D9D9D3;display:flex;align-items:flex-end;justify-content:center;overflow:hidden">
+<img id="hero-image" data-vwo="hero-image" src="assets/hero.svg" alt="ハンガーに掛けたコート、ニット、シャツ" width="1200" height="820" style="width:100%;height:auto;display:block">
+</div>
+</div>
+</section>
+
+<section id="products" class="sec" style="background:#fff">
+<div class="in" style="display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.3em;font-weight:500;color:#5E5E5A">ITEMS</span>
+<h2 style="margin:0;font-size:32px;font-weight:500;letter-spacing:.06em">おすすめのアイテム</h2>
+<span style="font-size:13px;color:#5E5E5A">商品名・価格・画像はすべてデモ用のダミーです</span>
+</div>
+<div id="chips" data-vwo="category-filter" style="display:flex;flex-wrap:wrap;gap:10px" role="group" aria-label="カテゴリ"></div>
+</div>
+<div id="grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:36px 24px"></div>
+</div>
+</section>
+
+<section id="lookbook" class="sec" style="padding-top:80px;padding-bottom:80px">
+<div class="in" style="display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.3em;font-weight:500;color:#5E5E5A">LOOKBOOK</span>
+<h2 style="margin:0;font-size:32px;font-weight:500;letter-spacing:.06em">冬のスタイリング</h2>
+<span style="font-size:13px;color:#5E5E5A">枠をクリックすると、お手元の写真に差し替えられます(この画面内のみ)</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
+<div style="display:flex;flex-direction:column;gap:12px"><button type="button" class="slot" data-vwo="lookbook-1" aria-label="LOOK 01"><img src="assets/look-1.svg" alt="LOOK 01" width="600" height="800"></button><span style="font-size:14px;line-height:1.7">ベルテッドコートで作る、きれいめの通勤スタイル。</span></div>
+<div style="display:flex;flex-direction:column;gap:12px"><button type="button" class="slot" data-vwo="lookbook-2" aria-label="LOOK 02"><img src="assets/look-2.svg" alt="LOOK 02" width="600" height="800"></button><span style="font-size:14px;line-height:1.7">ニットとチノを合わせた、休日のリラックスコーデ。</span></div>
+<div style="display:flex;flex-direction:column;gap:12px"><button type="button" class="slot" data-vwo="lookbook-3" aria-label="LOOK 03"><img src="assets/look-3.svg" alt="LOOK 03" width="600" height="800"></button><span style="font-size:14px;line-height:1.7">シャツ一枚にトートを合わせた、軽やかな街歩き。</span></div>
+</div>
+</div>
+<input id="file" type="file" accept="image/*" hidden aria-label="写真を選ぶ">
+</section>
+
+<section class="sec" style="background:#141414;color:#F4F4F2">
+<div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.3em;color:#A9A9A2">MATERIAL</span><b style="font-size:18px;font-weight:500">素材にこだわる</b><span style="font-size:14px;line-height:1.9;color:#C9C9C3">オーガニックコットンやウールなど、肌ざわりと耐久性で素材を選んでいます。</span></div>
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.3em;color:#A9A9A2">FIT</span><b style="font-size:18px;font-weight:500">サイズ交換は片道無料</b><span style="font-size:14px;line-height:1.9;color:#C9C9C3">届いてから7日以内なら、サイズ違いへの交換の送料はこちらが負担します。</span></div>
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.3em;color:#A9A9A2">SHIPPING</span><b style="font-size:18px;font-weight:500">最短で翌日出荷</b><span style="font-size:14px;line-height:1.9;color:#C9C9C3">11,000円以上のご注文で送料無料。ギフト包装にも対応しています。</span></div>
+</div>
+</section>
+
+<section class="sec" style="background:#E7E7E2;padding-top:64px;padding-bottom:64px">
+<div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:20px;align-items:center;text-align:center">
+<h2 style="margin:0;font-size:26px;font-weight:500;letter-spacing:.06em">新作とセールのお知らせ</h2>
+<span style="font-size:14px;color:#43433F">メールアドレスを登録すると、入荷情報をお届けします。</span>
+<div id="nl" style="display:flex;flex-wrap:wrap;gap:12px;width:100%;justify-content:center">
+<label for="mail" style="position:absolute;left:-9999px">メールアドレス</label>
+<input id="mail" type="email" placeholder="mail@example.com" style="flex:1 1 280px;max-width:400px;min-height:48px;padding:0 20px;border:1.5px solid #141414;border-radius:0;font-size:15px;background:#fff;color:#141414">
+<button id="sub" class="btn" data-vwo="newsletter-submit" type="button" style="background:#141414;color:#F4F4F2;border:0;padding:0 32px;min-height:48px;font-size:14px;font-weight:700;letter-spacing:.08em">登録する</button>
+</div>
+</div>
+</section>
+
+<footer style="background:#0C0C0C;color:#A9A9A2;padding:56px 48px 40px">
+<div class="in" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-wrap:wrap;gap:32px 64px;justify-content:space-between">
+<span style="font-family:'Jost',sans-serif;font-weight:600;font-size:26px;letter-spacing:.32em;color:#F4F4F2">TOKI</span>
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;font-size:13px"><a href="#top">ご利用ガイド</a><a href="#top">配送・送料</a><a href="#top">返品・交換</a><a href="#top">サイズガイド</a><a href="#top">特定商取引法に基づく表記</a><a href="#top">プライバシーポリシー</a></div>
+</div>
+<span style="font-size:12px;line-height:1.8;border-top:1px solid #2A2A28;padding-top:24px">本サイトはデモです。ブランド名、商品、価格、店舗情報はすべて架空のものです。</span>
+</div>
+</footer>
+
+<script>
+(function(){
+var P=[
+['TOPS','tops','オーガニックコットン クルーネックTシャツ',4400,'g-tee','#E9E6DE',['#E9E6DE','#2A2A2A','#8FA3B8'],'POPULAR','p-01'],
+['TOPS','tops','ヘビーウェイト ポケットTシャツ',5200,'g-tee','#3A3A3C',['#3A3A3C','#E9E6DE'],'','p-02'],
+['TOPS','tops','オックスフォード ボタンダウンシャツ',9800,'g-shirt','#9DB4CE',['#9DB4CE','#FFFFFF','#2E3B55'],'NEW','p-03'],
+['TOPS','tops','ウールブレンド クルーネックニット',13200,'g-knit','#C9B99C',['#C9B99C','#3A3A3C','#7A3E3E'],'','p-04'],
+['OUTER','outer','ベルテッド ロングコート',32000,'g-coat','#4A5238',['#4A5238','#2B2B2B'],'NEW','p-05'],
+['BOTTOMS','bottoms','テーパード ウールトラウザー',11000,'g-pants','#1F2430',['#1F2430','#6B6B66'],'','p-06'],
+['BOTTOMS','bottoms','ワイド コットンチノパンツ',9900,'g-pants','#CDBB98',['#CDBB98','#4A5238','#2A2A2A'],'POPULAR','p-07'],
+['BAGS','bags','ヘビーキャンバス トートバッグ',4900,'g-tote','#E3DED2',['#E3DED2','#2A2A2A'],'','p-08']
+];
+var L=[['all','ALL'],['tops','TOPS'],['outer','OUTER'],['bottoms','BOTTOMS'],['bags','BAGS']];
+var cat='all',n=0,sum=0;
+function track(name,props){try{window.VWO=window.VWO||[];VWO.event=VWO.event||function(){VWO.push(['event'].concat([].slice.call(arguments)))};VWO.event(name,props||{})}catch(e){}}
+var yen=function(v){return '¥'+v.toLocaleString('ja-JP')};
+var $=function(id){return document.getElementById(id)};
+function chips(){
+  $('chips').innerHTML=L.map(function(l){var on=l[0]===cat;
+    return '<button type="button" data-k="'+l[0]+'" style="background:'+(on?'#141414':'transparent')+';color:'+(on?'#F4F4F2':'#141414')+';border:1.5px solid #141414;padding:10px 22px;font-size:13px;font-weight:500;letter-spacing:.06em;min-height:44px">'+l[1]+'</button>'}).join('');
+}
+function grid(){
+  $('grid').innerHTML=P.map(function(p,i){ if(cat!=='all'&&p[1]!==cat) return '';
+    return '<article class="tile" style="display:flex;flex-direction:column;gap:14px">'+
+    '<div style="background:#EFEFEB;aspect-ratio:4/5;position:relative;overflow:hidden">'+
+    (p[7]?'<span style="position:absolute;top:14px;left:14px;z-index:1;background:#141414;color:#F4F4F2;font-family:Jost,sans-serif;font-size:11px;font-weight:500;letter-spacing:.18em;padding:5px 10px">'+p[7]+'</span>':'')+
+    '<img class="pic" data-vwo="product-image" src="assets/'+p[8]+'.svg" alt="'+p[2]+'" width="400" height="500" style="width:100%;height:100%;object-fit:cover;display:block"></div>'+
+    '<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;color:#5E5E5A;letter-spacing:.1em">'+p[0]+'</span>'+
+    '<h3 style="margin:0;font-size:15px;font-weight:500;line-height:1.6">'+p[2]+'</h3>'+
+    '<div style="display:flex;gap:6px">'+p[6].map(function(c){return '<span style="width:14px;height:14px;border-radius:50%;background:'+c+';border:1px solid #C9C9C3;display:inline-block"></span>'}).join('')+'</div></div>'+
+    '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto"><span style="font-size:18px;font-weight:500">'+yen(p[3])+'<span style="font-size:11px;font-weight:400;color:#5E5E5A">(税込)</span></span>'+
+    '<button class="btn" type="button" data-vwo="add-to-cart" data-product="'+p[2]+'" data-i="'+i+'" style="background:#141414;color:#F4F4F2;border:0;padding:10px 18px;font-size:12px;font-weight:700;letter-spacing:.08em;min-height:44px">カートへ</button></div></article>'}).join('');
+}
+$('chips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cat=b.dataset.k;track('filter_category',{category:cat});chips();grid()});
+$('grid').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;n++;sum+=P[b.dataset.i][3];track('add_to_cart',{product:P[b.dataset.i][2],price:P[b.dataset.i][3]});$('cc').textContent=n;$('ct').textContent=yen(sum)});
+$('sub').addEventListener('click',function(){$('nl').innerHTML='<b style="font-size:16px">ご登録ありがとうございます(デモのため送信はされません)</b>'});
+var cur=null,f=$('file');
+document.querySelectorAll('.slot').forEach(function(s){s.addEventListener('click',function(){cur=s;f.click()})});
+f.addEventListener('change',function(){var x=f.files[0];if(!x||!cur)return;var r=new FileReader();r.onload=function(){cur.querySelector('img').src=r.result};r.readAsDataURL(x);f.value=''});
+chips();grid();
+})();
+</script>
+</body>
+</html>
