@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<!-- Start Wingify SmartCode -->
+<script src="https://edge.wingify.net/tag/1256742.js"></script>
+<!-- End Wingify SmartCode -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ご注文手続き | TOKI デモストア</title>
+<meta name="description" content="ご注文手続き">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="checkout">
+<a class="bar" href="sale.html" data-vwo="sale-banner">WINTER SALE 一部商品 最大20%OFF / 11,000円以上のご購入で送料無料(デモ表示) →</a>
+<header class="site">
+<a class="logo" href="index.html" data-vwo="logo">TOKI</a>
+<nav class="main" aria-label="メイン"><a href="products.html">NEW</a><a href="tops.html">TOPS</a><a href="outer.html">OUTER</a><a href="bottoms.html">BOTTOMS</a><a href="bags.html">BAGS</a><a href="sale.html" class="sale">SALE</a><a href="lookbook.html">LOOKBOOK</a></nav>
+<div class="hr">
+<form class="sf" id="sf" role="search"><input id="q" type="search" placeholder="キーワード検索" aria-label="商品を検索"><button type="submit" data-vwo="search-submit">検索</button></form>
+<a class="cartbtn" id="cart-link" href="cart.html" data-vwo="cart-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F4F4F2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>カート <span id="cc">0</span>点</span><span class="amt" id="ct">¥0</span></a>
+</div>
+</header>
+<div class="crumbs"><a href="index.html">HOME</a> / <a href="cart.html">カート</a> / <span>ご注文手続き</span></div><div class="ph"><h1>ご注文手続き</h1><span class="muted">デモサイトのため、入力内容は送信されず、決済も行われません。</span></div>
+<div class="two"><form id="cform" novalidate>
+<fieldset class="fs"><legend>お届け先</legend>
+<div class="fld" data-f="name"><label for="f-name">お名前</label><input id="f-name" name="name" type="text" autocomplete="off" placeholder="山田 太郎"><span class="e"></span></div>
+<div class="fld" data-f="email"><label for="f-email">メールアドレス</label><input id="f-email" name="email" type="email" autocomplete="off" placeholder="demo@example.com"><span class="e"></span></div>
+<div class="cols"><div class="fld" data-f="zip"><label for="f-zip">郵便番号</label><input id="f-zip" name="zip" type="text" autocomplete="off" placeholder="123-4567"><span class="e"></span></div>
+<div class="fld" data-f="pref"><label for="f-pref">都道府県</label><select id="f-pref" name="pref"><option value="">選択してください</option><option>北海道</option><option>青森県</option><option>岩手県</option><option>宮城県</option><option>秋田県</option><option>山形県</option><option>福島県</option><option>茨城県</option><option>栃木県</option><option>群馬県</option><option>埼玉県</option><option>千葉県</option><option>東京都</option><option>神奈川県</option><option>新潟県</option><option>富山県</option><option>石川県</option><option>福井県</option><option>山梨県</option><option>長野県</option><option>岐阜県</option><option>静岡県</option><option>愛知県</option><option>三重県</option><option>滋賀県</option><option>京都府</option><option>大阪府</option><option>兵庫県</option><option>奈良県</option><option>和歌山県</option><option>鳥取県</option><option>島根県</option><option>岡山県</option><option>広島県</option><option>山口県</option><option>徳島県</option><option>香川県</option><option>愛媛県</option><option>高知県</option><option>福岡県</option><option>佐賀県</option><option>長崎県</option><option>熊本県</option><option>大分県</option><option>宮崎県</option><option>鹿児島県</option><option>沖縄県</option></select><span class="e"></span></div></div>
+<div class="fld" data-f="addr"><label for="f-addr">住所</label><input id="f-addr" name="addr" type="text" autocomplete="off" placeholder="市区町村・番地・建物名"><span class="e"></span></div>
+<div class="fld" data-f="tel"><label for="f-tel">電話番号</label><input id="f-tel" name="tel" type="tel" autocomplete="off" placeholder="09012345678"><span class="e"></span></div>
+</fieldset>
+<fieldset class="fs"><legend>お支払い方法</legend><div class="pay">
+<label><input type="radio" name="pay" value="card" checked> クレジットカード</label>
+<label><input type="radio" name="pay" value="konbini"> コンビニ払い</label>
+<label><input type="radio" name="pay" value="cod"> 代金引換(手数料330円)</label></div></fieldset>
+<div class="fld" style="margin-bottom:24px"><label style="font-weight:400;display:flex;gap:10px;align-items:center"><input type="checkbox" name="agree" style="width:20px;height:20px"> <span>利用規約とプライバシーポリシーに同意します</span></label><span class="e" id="aerr"></span></div>
+<button class="btn block" type="submit" id="placeorder" data-vwo="place-order" style="min-height:56px">注文を確定する</button>
+</form>
+<aside class="sum"><b style="font-size:16px">ご注文内容</b><div id="sumlines" style="display:flex;flex-direction:column;gap:14px"></div><a href="cart.html" style="font-size:13px;text-decoration:underline">カートに戻る</a></aside></div>
+<footer class="site">
+<div class="in"><div class="top"><a class="logo" href="index.html">TOKI</a>
+<div class="links"><a href="guide.html">ご利用ガイド</a><a href="guide.html#shipping">配送・送料</a><a href="guide.html#returns">返品・交換</a><a href="size-guide.html">サイズガイド</a><a href="about.html">ブランドについて</a><a href="legal.html">特定商取引法に基づく表記</a><a href="legal.html#privacy">プライバシーポリシー</a></div></div>
+<div class="cp">本サイトはデモです。ブランド名、商品、価格、店舗情報はすべて架空のものです。</div></div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
