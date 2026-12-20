@@ -10,12 +10,24 @@ function byId(id){for(var i=0;i<PR.length;i++){if(PR[i].id===id)return PR[i]}ret
 function page(){return document.body.getAttribute('data-page')||''}
 
 /* ---------- Wingify custom events ---------- */
+var _tq=[],_tt=0,_tn=0;
+function _flush(){
+  var V=window.VWO;
+  if(V&&!Array.isArray(V)&&typeof V.event==='function'){
+    while(_tq.length){var a=_tq.shift();try{V.event(a[0],a[1])}catch(e){}}
+    return true;
+  }
+  return false;
+}
 function track(name,props){
   try{
-    window.VWO=window.VWO||[];
-    VWO.event=VWO.event||function(){VWO.push(['event'].concat([].slice.call(arguments)))};
     props=props||{}; props.page=page();
-    VWO.event(name,props);
+    if(_tq.length<200)_tq.push([name,props]);
+    if(!_flush()&&!_tt){
+      _tt=setInterval(function(){
+        if(_flush()||++_tn>60){clearInterval(_tt);_tt=0;_tn=0}
+      },500);
+    }
   }catch(e){}
 }
 window.tokiTrack=track;
@@ -215,7 +227,18 @@ function checkout(){
     '<div class="r2"><span>送料</span><span>'+(t.ship?yen(t.ship):'無料')+'</span></div>'+
     (t.disc?'<div class="r2" style="color:#B3261E"><span>クーポン</span><span>−'+yen(t.disc)+'</span></div>':'')+
     '<div class="r2 tot"><span>合計(税込)</span><span>'+yen(t.total)+'</span></div>'}
-  $$('input[name=pay]').forEach(function(r){r.addEventListener('change',function(){track('payment_selected',{method:r.value})})});
+  function cardToggle(){var r=form.elements['pay'];var v=r&&r.value;var b=$('#cardbox');if(b)b.style.display=(v==='card')?'block':'none'}
+  $$('input[name=pay]').forEach(function(r){r.addEventListener('change',function(){cardToggle();track('payment_selected',{method:r.value})})});
+  cardToggle();
+  var sb=$('#sample');
+  if(sb)sb.addEventListener('click',function(){
+    var d={name:'山田 太郎',email:'demo@example.com',zip:'150-0001',pref:'東京都',addr:'渋谷区神宮前1-2-3 サンプルビル101',tel:'09012345678',cnum:'4242 4242 4242 4242',cexp:'12/30',ccvc:'123'};
+    Object.keys(d).forEach(function(k){var el=form.elements[k];if(el)el.value=d[k]});
+    var pay=form.querySelector('input[name=pay][value=card]');if(pay){pay.checked=true;cardToggle()}
+    var ag=form.elements['agree'];if(ag)ag.checked=true;
+    clear();
+    track('sample_fill',{});
+  });
   var touched={};
   $$('#cform input[type=text],#cform input[type=email],#cform input[type=tel]').forEach(function(i){
     i.addEventListener('focus',function(){if(!touched[i.name]){touched[i.name]=1;track('checkout_field_focus',{field:i.name})}});
@@ -231,6 +254,11 @@ function checkout(){
     if(!v('pref'))errs.push(bad('pref','都道府県を選択してください'));
     if(!v('addr'))errs.push(bad('addr','住所を入力してください'));
     if(!/^[0-9-]{10,13}$/.test(v('tel')))errs.push(bad('tel','電話番号を入力してください'));
+    if((form.elements['pay'].value||'card')==='card'){
+      if(!/^\d{13,19}$/.test(v('cnum').replace(/[\s-]/g,'')))errs.push(bad('cnum','カード番号を入力してください(数字13〜19桁)'));
+      if(!/^(0[1-9]|1[0-2])\/?\d{2}$/.test(v('cexp')))errs.push(bad('cexp','有効期限を「12/30」の形式で入力してください'));
+      if(!/^\d{3,4}$/.test(v('ccvc')))errs.push(bad('ccvc','セキュリティコードを入力してください'));
+    }
     var agree=form.elements['agree'];
     var ae=$('#aerr'); if(ae)ae.textContent='';
     if(agree&&!agree.checked){errs.push('agree');if(ae)ae.textContent='利用規約への同意が必要です'}
