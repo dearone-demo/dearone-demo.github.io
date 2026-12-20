@@ -112,7 +112,7 @@ details.acc{border-top:1px solid #DADAD5;padding:14px 0}
 details.acc:last-of-type{border-bottom:1px solid #DADAD5}
 details.acc summary{cursor:pointer;font-size:14px;font-weight:700;letter-spacing:.06em;list-style:none;display:flex;justify-content:space-between}
 details.acc summary::after{content:'+';font-size:18px}
-details.acc[open] summary::after{content:'−'}
+details.acc[open] summary::after{content:'\2212 '}
 details.acc div{font-size:14px;line-height:1.9;color:#43433F;padding-top:10px}
 
 /* cart + checkout */
